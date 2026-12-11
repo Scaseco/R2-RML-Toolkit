@@ -5,7 +5,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>org.aksw.rmltk</groupId>
 	<artifactId>rmltk-parent</artifactId>
-	<version>6.2.0-1-SNAPSHOT</version>
+	<version>6.4.0-1-SNAPSHOT</version>
 	<packaging>pom</packaging>
 	<name>RML API - Jena - Parent</name>
 	<description>(R2)RML Toolkit based on Jena's Polymorphism System</description>
@@ -75,8 +75,8 @@
 		</developer>
 	</developers>
 	<properties>
-		<jena.version>6.2.0</jena.version>
-		<jenax.version>6.2.0-1-SNAPSHOT</jenax.version>
+		<jena.version>6.4.0-SNAPSHOT</jena.version>
+		<jenax.version>6.4.0-1-SNAPSHOT</jenax.version>
 		<aksw-commons.version>0.9.13</aksw-commons.version>
 		<hikaricp.version>5.1.0</hikaricp.version>
 		<testcontainers.version>2.0.5</testcontainers.version>
