@@ -77,6 +77,7 @@
 	<properties>
 		<jena.version>6.4.0-SNAPSHOT</jena.version>
 		<jenax.version>6.4.0-1-SNAPSHOT</jenax.version>
+		<jena-resourceviews.version>0.9.0-SNAPSHOT</jena-resourceviews.version>
 		<aksw-commons.version>0.9.13</aksw-commons.version>
 		<hikaricp.version>5.1.0</hikaricp.version>
 		<testcontainers.version>2.0.5</testcontainers.version>
@@ -119,6 +120,17 @@
 				<groupId>org.aksw.jenax</groupId>
 				<artifactId>jenax-bom</artifactId>
 				<version>${jenax.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
+			</dependency>
+
+			<!-- jena-resourceviews: extracted reprogen successors (annotations/core keep the
+			     old org.aksw.jenax FQCNs, so this is a pure coordinate swap). Declared
+			     explicitly instead of relying on jenax-bom carrying it transitively. -->
+			<dependency>
+				<groupId>org.aksw.jena.resourceviews</groupId>
+				<artifactId>jena-resourceviews-bom</artifactId>
+				<version>${jena-resourceviews.version}</version>
 				<type>pom</type>
 				<scope>import</scope>
 			</dependency>

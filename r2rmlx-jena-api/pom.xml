@@ -20,6 +20,13 @@
 			<artifactId>r2rml-jena-api</artifactId>
 		</dependency>
 
+		<!-- Direct: sources import org.aksw.jenax.annotation.reprogen (previously arrived
+		     transitively via r2rml-jena-api's reprogen dependency) -->
+		<dependency>
+			<groupId>org.aksw.jena.resourceviews</groupId>
+			<artifactId>jena-resourceviews-annotations</artifactId>
+		</dependency>
+
 	</dependencies>
 </project>
 

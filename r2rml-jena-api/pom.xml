@@ -40,8 +40,8 @@
 <!-- 		</dependency> -->
 		
 		<dependency>
-			<groupId>org.aksw.jenax</groupId>
-			<artifactId>jenax-annotations-reprogen</artifactId>
+			<groupId>org.aksw.jena.resourceviews</groupId>
+			<artifactId>jena-resourceviews-annotations</artifactId>
 		</dependency>
 
 	</dependencies>
